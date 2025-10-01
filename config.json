@@ -1,0 +1,18 @@
+{
+    "includes": [
+        "Http/Controllers",
+        "Models"
+    ],
+    "exclude": [
+        "Console",
+        "Events",
+        "Exceptions",
+        "Http/Middleware",
+        "Jobs",
+        "Listeners",
+        "Providers",
+        "Http/Controllers/Controller.php",
+        "App/Models/Example.php",
+        "Http/Controllers/ExampleController.php"
+    ]
+}
